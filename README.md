@@ -1,11 +1,11 @@
 # F1 Telemetry Explorer
 
-A local [Formula Insights](https://formula-insights.com/)–style app focused on **oversteer / instability** analysis. Pick any FastF1 session, compare drivers, and see throttle traces, correction events, track hotspots, and estimated time lost.
+Pick any post 2020 session, compare drivers, and see throttle traces, correction events, track hotspots, and estimated time lost.
 
 ## Stack
 
-- **Backend:** FastAPI + FastF1 (`backend/`)
-- **Frontend:** React + TypeScript + Plotly (`frontend/`)
+- **Backend:** FastAPI + FastF1
+- **Frontend:** React + TypeScript + Plotly
 
 ## Requirements
 
@@ -32,25 +32,18 @@ npm run dev
 
 Open **http://localhost:5173**
 
-## Demo flow
-
-1. Year **2025**, Event **Las Vegas**, Session **Q**
-2. Driver A **NOR**, click **Fastest lap (A)**
-3. Enable **Compare**, Driver B **LEC**, **Fastest lap (B)**
-4. Click **Load analysis** (first load may take 1–2 minutes while FastF1 caches)
-
 ## Features
 
 - Session / driver / lap picker
-- Speed, throttle, brake, yaw-rate proxy charts (distance-aligned)
-- Red shading for instability (oversteer proxy)
+- Speed, throttle, brake, yaw-rate proxy charts
+- Red shading for instability
 - Track map with stable / near-limit / instability coloring
 - Correction markers, instability index, estimated time lost
-- Two-driver overlay compare
+- Two-driver overlay comparison
 
 ## API docs
 
-With the backend running: http://localhost:8000/docs
+While backend is running: http://localhost:8000/docs
 
 ## Limitations
 
