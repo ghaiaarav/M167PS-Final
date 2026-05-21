@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/sessionpicker.tsx","./src/components/statscard.tsx","./src/components/telemetrycharts.tsx","./src/components/trackmap.tsx"],"version":"5.6.3"}

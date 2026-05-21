@@ -1,0 +1,11 @@
+cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+frontend/dist/
+frontend/.vite/
+data/*.parquet
+.ipynb_checkpoints/
+*.pyc
